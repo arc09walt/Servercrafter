@@ -100,19 +100,6 @@ binaries**, never in the notes.
   160,469 bytes · SHA-256
   `710194fff791a9c980524e8dfa735af3dc30dc3cff4c5f6d126f3b491648fcb1`
 
-## A tip door
-
-The guide is free, and it stays free. If it walked you to a
-standing server and you'd like to leave something by the door,
-the button below is the door — it opens Cash App, any amount,
-entirely your call. It never asks before the walk is done,
-and it never asks twice.
-
-**[Leave a tip — Cash App](TIP-DOOR)**
-
-_(The button goes live when the porch's public front door
-does; this line is where it will hang.)_
-
 ## Files in this repo
 
 - `README.md` — this page.
